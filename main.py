@@ -1,3 +1,3 @@
 import os
-n,=os.listdir('/input')
-open('/output/'+n[:-2]+'out','w').write(('\n'.join(sorted(open('/input/'+n,newline='').read().split('\n')))+'\n')[1:])
+x,=os.listdir('/input')
+open('/output/'+x[:-2]+'out','w').write(('\n'.join(sorted(open('/input/'+x,newline='').read().split('\n')))+'\n')[1:])
