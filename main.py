@@ -1,3 +1,3 @@
 import os
-os.system(
-'sort /input/*>/output/`basename /input/* in`out')
+os.system (
+'sort /input/* >/output/`basename /input/* in`out')
